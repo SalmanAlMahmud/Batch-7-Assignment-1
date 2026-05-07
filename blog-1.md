@@ -9,7 +9,7 @@ These utility types help us create smaller and reusable versions of an existing 
 
 What is Pick?
 Pick allows us to select specific properties from a larger interface.
-
+```ts
 interface User {
   id: number;
   name: string;
@@ -18,7 +18,7 @@ interface User {
 }
 
 type UserProfile = Pick<User, "name" | "email">;
-
+```
 Here, UserProfile only contains:
 name
 email
@@ -27,7 +27,7 @@ This is useful when we only need limited user information.
 What is Omit?
 Omit works opposite to Pick.
 It removes specific properties from an interface.
-
+```ts
 interface User {
   id: number;
   name: string;
@@ -36,7 +36,7 @@ interface User {
 }
 
 type PublicUser = Omit<User, "password">;
-
+```
 Now PublicUser contains everything except password.
 This is very useful for hiding sensitive data.
 
